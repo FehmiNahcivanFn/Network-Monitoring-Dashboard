@@ -1,0 +1,37 @@
+ /* Siyah/Yeşil Hacker ve Terminal Teması */
+        body { 
+            background-color: #0d1117; 
+            color: #00ff00; 
+            font-family: 'Courier New', Courier, monospace; 
+            padding: 20px;
+        }
+        h1 { border-bottom: 1px solid #333; padding-bottom: 10px; }
+        
+        /* Buton Tasarımları */
+        button { 
+            background: #21262d; 
+            color: #c9d1d9; 
+            border: 1px solid #30363d; 
+            padding: 10px 15px; 
+            cursor: pointer; 
+            margin-right: 10px;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+        button:hover { background: #30363d; color: white; }
+        #btnKritik { color: #ff7b72; border-color: #ff7b72; } /* Kırmızı Buton */
+
+        /* Cihaz Kartları Tasarımı */
+        #panel { display: flex; flex-wrap: wrap; margin-top: 20px; gap: 15px; }
+        .cihaz-karti { 
+            background: #161b22; 
+            border: 1px solid #30363d; 
+            padding: 15px; 
+            width: 200px; 
+            border-radius: 8px;
+        }
+        .cihaz-karti h3 { margin-top: 0; color: #58a6ff; }
+        
+        /* Çöken sistemler için özel kırmızı uyarı sınıfı */
+        .cokus { border-color: red; box-shadow: 0 0 10px red; }
+        .cokus h3 { color: red; }

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ağ Yönetim Terminali</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>[ Terminal ] // Ağ İzleme Merkezi</h1>
+
+    <!-- Tetikleyicilerimiz (Events) -->
+    <button id="btnTum">Tüm Ağı Göster</button>
+    <button id="btnKritik">Sadece Çökenleri Süz (Filter)</button>
+
+    <!-- Yeni cihaz eklemek için input ve buton -->
+    <input id="yeniCihaz" /><button id="btnEkle">Cihaz Ekle</button>
+
+    <button id="btnLog">Merkezden Log Çek</button>
+
+    
+    <div
+      id="logPaneli"
+      style="
+        margin-top: 20px;
+        color: #ffcc00;
+        border: 1px dashed #ffcc00;
+        padding: 10px;
+      "
+    >
+      Sistem dinleniyor... Bekleyen yeni log yok.
+    </div>
+
+    <!-- JavaScript'in kartları içine dizeceği boş konteyner (DOM) -->
+    <div id="panel"></div>
+
+    <script src="ağ.js"></script>
+  </body>
+</html>
